@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discover Kyrgyzstan | Plan Your Trip</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact us to plan your trip to Kyrgyzstan. Share your dates and interests for a custom itinerary.">
+    <meta name="keywords" content="Kyrgyzstan travel planning, trip inquiry form">
+    <meta name="author" content="Bekaiym Bekturganova">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="logo-circle">DK</div>
+    <div class="title-block">
+        <h1>DISCOVER KYRGYZSTAN</h1>
+        <p class="tagline">Plan Your Trip</p>
+    </div>
+    <form class="search-form" action="#" method="get">
+        <label class="visually-hidden" for="search">Search</label>
+        <input type="search" id="search" name="q" placeholder="Search">
+        <button type="submit">Search</button>
+    </form>
+</header>
+
+<nav class="main-nav" aria-label="Main site navigation">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="culture.html">Culture &amp; Traditions</a></li>
+        <li><a href="cuisine.html">Cuisine</a></li>
+        <li><a href="plan.html" class="active">Plan Your Trip</a></li>
+    </ul>
+</nav>
+
+<main class="page-wrapper">
+    <section class="section-block" id="contact">
+        <header class="section-header">
+            <h2>Contact Us for a Trip Plan</h2>
+            <p>Tell us what kind of experience you are looking for in Kyrgyzstan.</p>
+        </header>
+
+        <form class="contact-form" action="#" method="post">
+            <div class="form-row">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="full-name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+    <label for="start-date">Start Date</label>
+    <input type="date" id="start-date" name="start-date" required>
+</div>
+
+<div class="form-group">
+    <label for="end-date">End Date</label>
+    <input type="date" id="end-date" name="end-date" required>
+</div>
+
+
+            <div class="form-row">
+                <label for="interest">Type of Interest</label>
+                <select id="interest" name="interest">
+                    <option value="">Please select</option>
+                    <option value="trekking">Trekking &amp; Hiking</option>
+                    <option value="culture">Culture &amp; History</option>
+                    <option value="lake">Lakes &amp; Relaxation</option>
+                    <option value="yurt">Yurt Camping &amp; Horseback Riding</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="message">Message / Comments</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Submit Inquiry</button>
+        </form>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="https://www.kyrgyzstan.travel/" target="_blank" rel="noopener">Official Tourism Site</a>
+    </div>
+    <p class="footer-meta">
+        &copy; 2025 Discover Kyrgyzstan · Designed by Bekaiym Bekturganova
+    </p>
+</footer>
+</body>
+</html>

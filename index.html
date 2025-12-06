@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discover Kyrgyzstan | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Kyrgyzstan: explore mountains, lakes, culture, cuisine, and travel tips for planning your trip.">
+    <meta name="keywords" content="Kyrgyzstan, travel, tourism, Issyk-Kul, Ala-Archa, Bishkek, Central Asia">
+    <meta name="author" content="Bekaiym Bekturganova">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="logo-circle">DK</div>
+
+    <div class="title-block">
+        <h1>DISCOVER KYRGYZSTAN</h1>
+        <p class="tagline">Explore the beauty, culture, and cuisine of Kyrgyzstan</p>
+    </div>
+
+    <form class="search-form" action="#" method="get">
+        <label class="visually-hidden" for="search">Search</label>
+        <input type="search" id="search" name="q" placeholder="Search">
+        <button type="submit">Search</button>
+    </form>
+</header>
+
+<nav class="main-nav" aria-label="Main Navigation">
+    <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="culture.html">Culture & Traditions</a></li>
+        <li><a href="cuisine.html">Cuisine</a></li>
+        <li><a href="plan.html">Plan Your Trip</a></li>
+    </ul>
+</nav>
+
+<main class="page-wrapper">
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-inner">
+            <h2>Kyrgyz Mountains</h2>
+            <p>Snow-capped Tien Shan peaks, alpine lakes, and open skies invite you to experience authentic nomadic adventures.</p>
+        </div>
+    </section>
+
+    <!-- INTRO GRID -->
+    <section class="intro-grid">
+        <article class="card emphasis">
+            <h3>Plan Your Trip</h3>
+            <p>Get ideas for the best time to visit, what to pack, and which regions match your travel style.</p>
+            <a href="plan.html" class="btn-primary">Start Planning</a>
+        </article>
+
+        <article class="card">
+            <h3>Cultural Highlights</h3>
+            <p>Experience the nomadic lifestyle, sleep in a yurt, ride horses, and enjoy traditional Kyrgyz hospitality.</p>
+            <a href="culture.html" class="btn-outline">Learn More</a>
+        </article>
+    </section>
+
+    <!-- TOP DESTINATIONS -->
+    <section class="section-block">
+        <header class="section-header">
+            <h3>Top Destinations</h3>
+            <p>Discover iconic travel spots across Kyrgyzstan.</p>
+        </header>
+
+        <div class="card-grid">
+
+            <article class="card destination-card">
+                <img src="Issyk-Kul-lake.jpg" alt="Issyk-Kul Lake" class="destination-img">
+                <h4>Issyk-Kul Lake</h4>
+                <p>Beautiful alpine lake perfect for summer escapes.</p>
+            </article>
+
+            <article class="card destination-card">
+                <img src="Explore the Beauty of National Park Ala Archa and City Tour.jpg" alt="Ala-Archa Canyon" class="destination-img">
+                <h4>Ala-Archa National Park</h4>
+                <p>Glaciers, forests, and dramatic mountain views.</p>
+            </article>
+
+            <article class="card destination-card">
+                <img src="1000_F_611719106_IJnvafMb3AXW4EoATh6MTK8vWGCnYW4z.jpg" alt="Bishkek City" class="destination-img">
+                <h4>Bishkek & Surroundings</h4>
+                <p>Markets, cafés, museums, and relaxing city parks.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CUISINE SPOTLIGHT -->
+    <section class="section-block">
+        <header class="section-header">
+            <h3>Cuisine Spotlight</h3>
+            <p>Warm, hearty dishes perfect after a day in the mountains.</p>
+        </header>
+
+        <div class="card-grid cuisine-grid">
+            <article class="card"><h4>Beshbarmak</h4><p>The national dish of Kyrgyzstan.</p></article>
+            <article class="card"><h4>Plov</h4><p>Rice with meat, carrots, and spices.</p></article>
+            <article class="card"><h4>Samsy</h4><p>Baked pastries from a clay tandoor.</p></article>
+            <article class="card"><h4>Qattama</h4><p>Flaky layered bread served with tea.</p></article>
+        </div>
+    </section>
+
+    <!-- ⭐ THREE LARGE SCROLL-AUTO-PLAY VIDEOS -->
+    <section class="section-block">
+        <header class="section-header">
+            <h2>Kyrgyzstan in Motion</h2>
+            <p>The videos will automatically play when you scroll to them.</p>
+        </header>
+
+        <div class="big-video-grid">
+
+            <video class="big-video" muted controls id="video1">
+                <source src="15320279-uhd_3840_2160_30fps.mp4" type="video/mp4">
+            </video>
+
+            <video class="big-video" muted controls id="video2">
+                <source src="15287625-uhd_3840_2160_60fps.mp4" type="video/mp4">
+            </video>
+
+            <video class="big-video" muted controls id="video3">
+                <source src="12587462_3840_2160_30fps.mp4" type="video/mp4">
+            </video>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="plan.html">Contact</a>
+        <a href="https://www.kyrgyzstan.travel/" target="_blank" rel="noopener">Official Tourism Site</a>
+    </div>
+
+    <p class="footer-meta">
+        &copy; 2025 Discover Kyrgyzstan · Designed by Bekaiym Bekturganova ·
+        <a href="mailto:travel@discoverkyrgyzstan.com">travel@discoverkyrgyzstan.com</a>
+    </p>
+</footer>
+
+<!-- ⭐ Auto-play videos when scrolled into view -->
+<script>
+    const videos = [
+        document.getElementById("video1"),
+        document.getElementById("video2"),
+        document.getElementById("video3")
+    ];
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            const vid = entry.target;
+            if (entry.isIntersecting) {
+                vid.play();
+            } else {
+                vid.pause();
+            }
+        });
+    }, { threshold: 0.5 });
+
+    videos.forEach(video => observer.observe(video));
+</script>
+
+</body>
+</html>
